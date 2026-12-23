@@ -83,7 +83,7 @@ figure.chart .srcline{font-size:13px;color:var(--soft);margin:8px 0 0;line-heigh
 table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
 th,td{text-align:left;padding:10px 13px;border-bottom:1px solid var(--line);vertical-align:top}
 th{background:var(--tint);font-weight:700}tr:last-child td{border-bottom:0}
-@media(max-width:600px){.tbl{overflow:visible}table{min-width:0}thead{display:none}tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}tr:last-child{border-bottom:0}td{display:block;border:0;padding:2px 14px}td:first-child{font-weight:700}}
+@media(max-width:600px){.tbl{overflow:visible}table{min-width:0}thead{display:none}tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}tr:last-child{border-bottom:0}td{display:block;border:0;padding:2px 14px}td:first-child{font-weight:700}td[data-label]::before{content:attr(data-label) ": ";font-weight:700;opacity:.72;font-size:.9em}}
 .note{font-size:14px;color:var(--soft)}
 .callout{background:var(--tint);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:22px 0}
 .qa{border-top:1px solid var(--line);padding-top:2px}
@@ -140,8 +140,8 @@ footer a{color:var(--soft)}
 <h2>What the local numbers say, and why they disagree</h2>
 <p>Before you set a price or promise an owner a result, look at more than one source. They measure different things.</p>
 <div class="tbl"><table><thead><tr><th>Source</th><th>Cabarete</th><th>Sosúa</th><th>What it measures</th></tr></thead><tbody>
-<tr><td>AirROI, quoted by <a href="https://dominicantoday.com/?p=4308" target="_blank" rel="noopener">Dominican Today</a></td><td>33.1% occupancy, about US$12,600 a year per listing</td><td>28.4% occupancy, about US$12,100 a year per listing</td><td>All listings, trailing 12 months, including part-time ones</td></tr>
-<tr><td><a href="https://airbtics.com/annual-airbnb-revenue-in-cabarete-dominican-republic" target="_blank" rel="noopener">Airbtics</a>, Nov 2025 to Oct 2026</td><td>51% median occupancy, about US$105 a night, about US$20,000 a year</td><td>Not checked</td><td>Median listing in its own sample</td></tr></tbody></table></div>
+<tr><td>AirROI, quoted by <a href="https://dominicantoday.com/?p=4308" target="_blank" rel="noopener">Dominican Today</a></td><td data-label="Cabarete">33.1% occupancy, about US$12,600 a year per listing</td><td data-label="Sosúa">28.4% occupancy, about US$12,100 a year per listing</td><td data-label="What it measures">All listings, trailing 12 months, including part-time ones</td></tr>
+<tr><td><a href="https://airbtics.com/annual-airbnb-revenue-in-cabarete-dominican-republic" target="_blank" rel="noopener">Airbtics</a>, Nov 2025 to Oct 2026</td><td data-label="Cabarete">51% median occupancy, about US$105 a night, about US$20,000 a year</td><td data-label="Sosúa">Not checked</td><td data-label="What it measures">Median listing in its own sample</td></tr></tbody></table></div>
 <p>The gap is the lesson. An average listing is often half-managed: few photos, slow replies, an empty calendar nobody updates. Airbtics also reports that active Cabarete listings grew 39.5% in a year, so waiting to be noticed gets harder. These are third-party estimates, not official statistics or a forecast for your property.</p>
 <h2>Who books, and what each one needs to read</h2>
 <div class="grid2">
@@ -152,9 +152,9 @@ footer a{color:var(--soft)}
 </div>
 <h2>A calendar that matches the coast</h2>
 <div class="tbl"><table><thead><tr><th>When guests come</th><th>What drives it</th><th>What to publish, and when</th></tr></thead><tbody>
-<tr><td>December to April</td><td>General high season</td><td>Winter rates, minimum stays and long-stay offers, live by September</td></tr>
-<tr><td>June to August</td><td>Thermal winds for kite and windsurf, school vacations</td><td>Kite-week and family pages, live by March</td></tr>
-<tr><td>The months between</td><td>Quieter, price-led</td><td>Monthly stays, retreats and Dominican weekend guests in Spanish</td></tr></tbody></table></div>
+<tr><td>December to April</td><td data-label="What drives it">General high season</td><td data-label="What to publish, and when">Winter rates, minimum stays and long-stay offers, live by September</td></tr>
+<tr><td>June to August</td><td data-label="What drives it">Thermal winds for kite and windsurf, school vacations</td><td data-label="What to publish, and when">Kite-week and family pages, live by March</td></tr>
+<tr><td>The months between</td><td data-label="What drives it">Quieter, price-led</td><td data-label="What to publish, and when">Monthly stays, retreats and Dominican weekend guests in Spanish</td></tr></tbody></table></div>
 <p class="note">Seasons as described by the national tourism site (<a href="https://www.godominicanrepublic.com/blog/post/why-cabarete-is-the-surf-and-wind-city" target="_blank" rel="noopener">GoDominicanRepublic</a>). The publishing dates are our planning advice.</p>
 <h2>The property page that earns a direct inquiry</h2>
 <ol><li><strong>One sentence that places it.</strong> “Three-bedroom villa in Sosúa, eight minutes’ walk to Playa Alicia.”</li>

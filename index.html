@@ -1553,6 +1553,8 @@
     }
     @media (max-width: 768px) {
       .mobile-sticky-cta { display: flex; }
+      /* The bar already has a WhatsApp button; the round one would sit on top of it */
+      .wa-fab { display: none; }
       /* Prevent sticky bar from covering content */
       body { padding-bottom: 72px; }
     }
@@ -1763,7 +1765,7 @@ img.brand-foot{display:block;width:280px!important;height:auto!important;max-wid
           </div>
           <div class="math-challenge">
             <label id="top-math-label">Quick check: What is <strong id="top-math-q">2 + 3</strong>?</label>
-            <input type="number" class="math-input" id="top-math-answer" placeholder="?" autocomplete="off" aria-label="Quick check: What is 2 + 3?" />
+            <input type="number" class="math-input" id="top-math-answer" placeholder="?" autocomplete="off" aria-labelledby="top-math-label" />
           </div>
           <button type="button" class="btn-submit" onclick="handleSubmit('top')">
             🚀 <span>Send My Free Audit Request</span>
@@ -1877,7 +1879,7 @@ img.brand-foot{display:block;width:280px!important;height:auto!important;max-wid
           <div class="form-group"><label>Tell us about your business &amp; goals</label><textarea name="message" id="bot-message" placeholder="We're a [type of business] in [location]. We want to rank for [keywords] and reach [target customers]..." aria-label="Tell us about your business &amp; goals"></textarea></div>
           <div class="math-challenge">
             <label id="bot-math-label">Quick check: What is <strong id="bot-math-q">3 + 4</strong>?</label>
-            <input type="number" class="math-input" id="bot-math-answer" placeholder="?" autocomplete="off" aria-label="Quick check: What is 3 + 4?" />
+            <input type="number" class="math-input" id="bot-math-answer" placeholder="?" autocomplete="off" aria-labelledby="bot-math-label" />
           </div>
           <button type="button" class="btn-submit" onclick="handleSubmit('bottom')">🌊 Send My Request</button>
           <p class="form-note">Or email directly: <a href="#contact-bottom" style="color:var(--amber);" class="eml" data-a="aW5mbw==" data-b="ZXlldG9hZC5jb20="><span class='eml-t' data-a='aW5mbw==' data-b='ZXlldG9hZC5jb20='>email</span></a> · We respond within 24 hours.</p>
