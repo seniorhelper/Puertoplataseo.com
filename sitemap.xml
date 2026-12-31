@@ -3,14 +3,14 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://puertoplataseo.com/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://puertoplataseo.com/" />
     <xhtml:link rel="alternate" hreflang="es-DO" href="https://puertoplataseo.com/es/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://puertoplataseo.com/" />
   </url>
   <url>
     <loc>https://puertoplataseo.com/es/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://puertoplataseo.com/" />
     <xhtml:link rel="alternate" hreflang="es-DO" href="https://puertoplataseo.com/es/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://puertoplataseo.com/" />
@@ -34,5 +34,17 @@
   <url>
     <loc>https://puertoplataseo.com/guia-seo-puerto-plata/</loc>
     <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://puertoplataseo.com/reviews-from-cruise-passengers/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://puertoplataseo.com/google-business-profile-tour-operators/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://puertoplataseo.com/restaurantes-puerto-plata-google/</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
 </urlset>
